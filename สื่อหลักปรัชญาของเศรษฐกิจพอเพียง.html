@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เศรษฐกิจพอเพียง - ชั้น ป.5 โดยคุณครู ตุ๊ก.ตุ๊ก </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #8B5CF6 0%, #10B981 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(139, 92, 246, 0.2);
+        }
+        
+        .bounce-in {
+            animation: bounceIn 0.6s ease-out;
+        }
+        
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .pulse-correct {
+            animation: pulseCorrect 0.6s ease-in-out;
+        }
+        
+        @keyframes pulseCorrect {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+    </style>
+</head>
+<body class="min-h-full gradient-bg font-sans">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 bounce-in">🌱 หลักปรัชญาของเศรษฐกิจพอเพียง 🌱</h1>
+            <p class="text-xl text-purple-100 slide-in">สำหรับนักเรียนชั้นประถมศึกษาปีที่ 5 จัดทำโดย ครูจิรัฐยา สังข์โกมล </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="flex justify-center mb-8">
+            <div class="bg-white rounded-full p-2 card-shadow">
+                <button onclick="showSection('learning')" id="btn-learning" class="px-6 py-3 rounded-full bg-purple-500 text-white font-semibold mx-2 transition-all hover:bg-purple-600">📚 เรียนรู้</button>
+                <button onclick="showSection('game')" id="btn-game" class="px-6 py-3 rounded-full bg-gray-200 text-gray-700 font-semibold mx-2 transition-all hover:bg-green-500 hover:text-white">🎮 เกมส์</button>
+            </div>
+        </div>
+
+        <!-- Learning Section -->
+        <div id="learning-section" class="section">
+            <div class="bg-white rounded-3xl p-8 card-shadow mb-8">
+                <h2 class="text-3xl font-bold text-purple-600 mb-6 text-center">💡 เศรษฐกิจพอเพียงคืออะไร?</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-gradient-to-br from-purple-50 to-green-50 p-6 rounded-2xl">
+                        <h3 class="text-xl font-bold text-purple-600 mb-4">🎯 ความหมาย</h3>
+                        <p class="text-gray-700 leading-relaxed">เศรษฐกิจพอเพียง คือ การดำรงชีวิตแบบพอประมาณ มีเหตุผล และมีภูมิคุ้มกันที่ดี ไม่ฟุ่มเฟือย ไม่ขาดแคลน</p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-green-50 to-purple-50 p-6 rounded-2xl">
+                        <h3 class="text-xl font-bold text-green-600 mb-4">👑 ผู้ริเริ่ม</h3>
+                        <p class="text-gray-700 leading-relaxed">พระบาทสมเด็จพระเจ้าอยู่หัว รัชกาลที่ 9 ทรงริเริ่มแนวคิดนี้เพื่อให้ประชาชนมีความสุขและยั่งยืน</p>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-purple-100 to-green-100 p-6 rounded-2xl mb-8">
+                    <h3 class="text-2xl font-bold text-center text-purple-600 mb-6">🏛️ หลัก 3 ห่วง 2 เงื่อนไข</h3>
+                    
+                    <div class="grid md:grid-cols-3 gap-6 mb-6">
+                        <div class="bg-white p-4 rounded-xl text-center card-shadow">
+                            <div class="text-4xl mb-3">⚖️</div>
+                            <h4 class="font-bold text-purple-600 mb-2">ความพอประมาณ</h4>
+                            <p class="text-sm text-gray-600">ไม่มากเกินไป ไม่น้อยเกินไป</p>
+                        </div>
+                        
+                        <div class="bg-white p-4 rounded-xl text-center card-shadow">
+                            <div class="text-4xl mb-3">🧠</div>
+                            <h4 class="font-bold text-green-600 mb-2">ความมีเหตุผล</h4>
+                            <p class="text-sm text-gray-600">คิดก่อนทำ มีเหตุมีผล</p>
+                        </div>
+                        
+                        <div class="bg-white p-4 rounded-xl text-center card-shadow">
+                            <div class="text-4xl mb-3">🛡️</div>
+                            <h4 class="font-bold text-purple-600 mb-2">ภูมิคุ้มกัน</h4>
+                            <p class="text-sm text-gray-600">เตรียมตัวรับมือปัญหา</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white p-4 rounded-xl text-center card-shadow">
+                            <div class="text-3xl mb-3">📚</div>
+                            <h4 class="font-bold text-green-600 mb-2">เงื่อนไข: ความรู้</h4>
+                            <p class="text-sm text-gray-600">มีความรู้ความเข้าใจ</p>
+                        </div>
+                        
+                        <div class="bg-white p-4 rounded-xl text-center card-shadow">
+                            <div class="text-3xl mb-3">❤️</div>
+                            <h4 class="font-bold text-purple-600 mb-2">เงื่อนไข: คุณธรรม</h4>
+                            <p class="text-sm text-gray-600">มีความซื่อสัตย์ เมttาธรรม</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-green-100 to-purple-100 p-6 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-center text-green-600 mb-6">🌟 ตัวอย่างการใช้ในชีวิตประจำวัน</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">💰</span>
+                                <span class="text-gray-700">ใช้เงินอย่างประหยัด ไม่ฟุ่มเฟือย</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">🍚</span>
+                                <span class="text-gray-700">กินอาหารพอดี ไม่เหลือทิ้ง</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">🌱</span>
+                                <span class="text-gray-700">ปลูกผักสวนครัวไว้กิน</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">♻️</span>
+                                <span class="text-gray-700">นำของเก่ามาใช้ใหม่</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">🤝</span>
+                                <span class="text-gray-700">ช่วยเหลือเพื่อนบ้าน</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg card-shadow">
+                                <span class="text-2xl mr-3">📖</span>
+                                <span class="text-gray-700">เรียนรู้สิ่งใหม่ๆ อยู่เสมอ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Section -->
+        <div id="game-section" class="section hidden">
+            <div class="bg-white rounded-3xl p-8 card-shadow">
+                <h2 class="text-3xl font-bold text-green-600 mb-6 text-center">🎮 เกมทดสอบความรู้</h2>
+                
+                <div id="game-container">
+                    <div id="question-container" class="mb-8">
+                        <div class="bg-gradient-to-r from-purple-100 to-green-100 p-6 rounded-2xl mb-6">
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="text-lg font-semibold text-purple-600">คำถามที่ <span id="question-number">1</span>/5</span>
+                                <span class="text-lg font-semibold text-green-600">คะแนน: <span id="score">0</span></span>
+                            </div>
+                            <h3 id="question-text" class="text-xl font-bold text-gray-800 mb-6"></h3>
+                            <div id="options-container" class="space-y-3"></div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button id="next-btn" onclick="nextQuestion()" class="px-8 py-3 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition-all disabled:bg-gray-300 disabled:cursor-not-allowed" disabled>ถัดไป</button>
+                        </div>
+                    </div>
+                    
+                    <div id="result-container" class="hidden text-center">
+                        <div class="bg-gradient-to-r from-purple-100 to-green-100 p-8 rounded-2xl">
+                            <h3 class="text-3xl font-bold text-green-600 mb-4">🎉 เสร็จสิ้น!</h3>
+                            <p class="text-xl mb-6">คะแนนของคุณ: <span id="final-score" class="font-bold text-purple-600"></span>/5</p>
+                            <div id="performance-message" class="text-lg mb-6"></div>
+                            <button onclick="restartGame()" class="px-8 py-3 bg-purple-500 text-white font-bold rounded-full hover:bg-purple-600 transition-all">เล่นใหม่</button>
+                        </div>
+                        
+                        <div id="answers-review" class="mt-8 bg-gray-50 p-6 rounded-2xl">
+                            <h4 class="text-xl font-bold text-gray-800 mb-4">📝 เฉลยคำตอบ</h4>
+                            <div id="answers-list" class="space-y-4 text-left"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                question: "เศรษฐกิจพอเพียงมีหลักการกี่ห่วง?",
+                options: ["2 ห่วง", "3 ห่วง", "4 ห่วง", "5 ห่วง"],
+                correct: 1,
+                explanation: "เศรษฐกิจพอเพียงมีหลักการ 3 ห่วง คือ ความพอประมาณ ความมีเหตุผล และการมีภูมิคุ้มกันที่ดี"
+            },
+            {
+                question: "ใครเป็นผู้ริเริ่มแนวคิดเศรษฐกิจพอเพียง?",
+                options: ["พระบาทสมเด็จพระเจ้าอยู่หัว รัชกาลที่ 9", "พระบาทสมเด็จพระเจ้าอยู่หัว รัชกาลที่ 10", "นายกรัฐมนตรี", "รัฐมนตรีเกษตร"],
+                correct: 0,
+                explanation: "พระบาทสมเด็จพระเจ้าอยู่หัว รัชกาลที่ 9 ทรงเป็นผู้ริเริ่มแนวคิดเศรษฐกิจพอเพียง"
+            },
+            {
+                question: "ข้อใดไม่ใช่หลักการของเศรษฐกิจพอเพียง?",
+                options: ["ความพอประมาณ", "ความมีเหตุผล", "ความโลภ", "ภูมิคุ้มกัน"],
+                correct: 2,
+                explanation: "ความโลภไม่ใช่หลักการของเศรษฐกิจพอเพียง หลักการที่ถูกต้องคือ ความพอประมาณ ความมีเหตุผล และภูมิคุ้มกัน"
+            },
+            {
+                question: "เงื่อนไขของเศรษฐกิจพอเพียงมีกี่ข้อ?",
+                options: ["1 ข้อ", "2 ข้อ", "3 ข้อ", "4 ข้อ"],
+                correct: 1,
+                explanation: "เงื่อนไขของเศรษฐกิจพอเพียงมี 2 ข้อ คือ ความรู้ และคุณธรรม"
+            },
+            {
+                question: "การใช้เงินอย่างประหยัด ไม่ฟุ่มเฟือย เป็นตัวอย่างของหลักการข้อใด?",
+                options: ["ความมีเหตุผล", "ความพอประมาณ", "ภูมิคุ้มกัน", "คุณธรรม"],
+                correct: 1,
+                explanation: "การใช้เงินอย่างประหยัด ไม่ฟุ่มเฟือย เป็นตัวอย่างของความพอประมาณ"
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let selectedAnswer = null;
+        let userAnswers = [];
+
+        function showSection(section) {
+            document.getElementById('learning-section').classList.add('hidden');
+            document.getElementById('game-section').classList.add('hidden');
+            
+            document.getElementById('btn-learning').className = 'px-6 py-3 rounded-full bg-gray-200 text-gray-700 font-semibold mx-2 transition-all hover:bg-purple-500 hover:text-white';
+            document.getElementById('btn-game').className = 'px-6 py-3 rounded-full bg-gray-200 text-gray-700 font-semibold mx-2 transition-all hover:bg-green-500 hover:text-white';
+            
+            if (section === 'learning') {
+                document.getElementById('learning-section').classList.remove('hidden');
+                document.getElementById('btn-learning').className = 'px-6 py-3 rounded-full bg-purple-500 text-white font-semibold mx-2 transition-all hover:bg-purple-600';
+            } else {
+                document.getElementById('game-section').classList.remove('hidden');
+                document.getElementById('btn-game').className = 'px-6 py-3 rounded-full bg-green-500 text-white font-semibold mx-2 transition-all hover:bg-green-600';
+                if (currentQuestion === 0 && score === 0) {
+                    loadQuestion();
+                }
+            }
+        }
+
+        function loadQuestion() {
+            const question = questions[currentQuestion];
+            document.getElementById('question-number').textContent = currentQuestion + 1;
+            document.getElementById('question-text').textContent = question.question;
+            document.getElementById('score').textContent = score;
+            
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'w-full p-4 text-left bg-white border-2 border-gray-200 rounded-xl hover:border-purple-300 hover:bg-purple-50 transition-all';
+                button.textContent = `${String.fromCharCode(65 + index)}. ${option}`;
+                button.onclick = () => selectAnswer(index, button);
+                optionsContainer.appendChild(button);
+            });
+            
+            selectedAnswer = null;
+            document.getElementById('next-btn').disabled = true;
+        }
+
+        function selectAnswer(answerIndex, buttonElement) {
+            // Remove previous selection
+            document.querySelectorAll('#options-container button').forEach(btn => {
+                btn.className = 'w-full p-4 text-left bg-white border-2 border-gray-200 rounded-xl hover:border-purple-300 hover:bg-purple-50 transition-all';
+            });
+            
+            // Highlight selected answer
+            buttonElement.className = 'w-full p-4 text-left bg-purple-100 border-2 border-purple-400 rounded-xl transition-all';
+            
+            selectedAnswer = answerIndex;
+            userAnswers[currentQuestion] = answerIndex;
+            document.getElementById('next-btn').disabled = false;
+            
+            // Show correct/incorrect immediately
+            const question = questions[currentQuestion];
+            const isCorrect = answerIndex === question.correct;
+            
+            if (isCorrect) {
+                buttonElement.className = 'w-full p-4 text-left bg-green-100 border-2 border-green-400 rounded-xl transition-all pulse-correct';
+                score++;
+                document.getElementById('score').textContent = score;
+            } else {
+                buttonElement.className = 'w-full p-4 text-left bg-red-100 border-2 border-red-400 rounded-xl transition-all';
+                // Show correct answer
+                document.querySelectorAll('#options-container button')[question.correct].className = 'w-full p-4 text-left bg-green-100 border-2 border-green-400 rounded-xl transition-all';
+            }
+            
+            // Disable all buttons after selection
+            document.querySelectorAll('#options-container button').forEach(btn => {
+                btn.disabled = true;
+                btn.style.cursor = 'not-allowed';
+            });
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            
+            if (currentQuestion < questions.length) {
+                setTimeout(() => {
+                    loadQuestion();
+                }, 500);
+            } else {
+                setTimeout(() => {
+                    showResults();
+                }, 500);
+            }
+        }
+
+        function showResults() {
+            document.getElementById('question-container').classList.add('hidden');
+            document.getElementById('result-container').classList.remove('hidden');
+            
+            document.getElementById('final-score').textContent = score;
+            
+            let message = '';
+            if (score === 5) {
+                message = '🌟 ยอดเยี่ยม! คุณเข้าใจเศรษฐกิจพอเพียงเป็นอย่างดี';
+            } else if (score >= 3) {
+                message = '👍 ดีมาก! คุณมีความรู้เรื่องเศรษฐกิจพอเพียงในระดับดี';
+            } else {
+                message = '📚 ควรศึกษาเพิ่มเติม ลองอ่านเนื้อหาอีกครั้งแล้วเล่นใหม่นะ';
+            }
+            
+            document.getElementById('performance-message').textContent = message;
+            
+            // Show answers review
+            const answersList = document.getElementById('answers-list');
+            answersList.innerHTML = '';
+            
+            questions.forEach((question, index) => {
+                const answerDiv = document.createElement('div');
+                const userAnswer = userAnswers[index];
+                const isCorrect = userAnswer === question.correct;
+                
+                answerDiv.className = `p-4 rounded-lg ${isCorrect ? 'bg-green-50 border-l-4 border-green-400' : 'bg-red-50 border-l-4 border-red-400'}`;
+                answerDiv.innerHTML = `
+                    <div class="font-semibold mb-2">${index + 1}. ${question.question}</div>
+                    <div class="text-sm mb-2">
+                        <span class="font-medium">คำตอบของคุณ:</span> ${question.options[userAnswer]} ${isCorrect ? '✅' : '❌'}
+                    </div>
+                    ${!isCorrect ? `<div class="text-sm mb-2"><span class="font-medium">คำตอบที่ถูก:</span> ${question.options[question.correct]} ✅</div>` : ''}
+                    <div class="text-sm text-gray-600"><span class="font-medium">คำอธิบาย:</span> ${question.explanation}</div>
+                `;
+                answersList.appendChild(answerDiv);
+            });
+        }
+
+        function restartGame() {
+            currentQuestion = 0;
+            score = 0;
+            selectedAnswer = null;
+            userAnswers = [];
+            
+            document.getElementById('question-container').classList.remove('hidden');
+            document.getElementById('result-container').classList.add('hidden');
+            
+            loadQuestion();
+        }
+
+        // Initialize
+        showSection('learning');
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98b2676993327335',t:'MTc1OTg5MjU5NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
